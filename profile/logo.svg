@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KeyMNT">
+  <path d="M18 2h20l24 24v20a16 16 0 0 1-16 16H18A16 16 0 0 1 2 46V18A16 16 0 0 1 18 2Z" fill="#087f78"/>
+  <g fill="#ffffff">
+    <circle cx="31.5" cy="20" r="8.5"/>
+    <rect x="29" y="25" width="5" height="25.5" rx="2.5"/>
+    <rect x="34" y="34.5" width="7.5" height="4.5" rx="2.25"/>
+    <rect x="34" y="42.5" width="5" height="4.5" rx="2.25"/>
+  </g>
+  <circle cx="31.5" cy="20" r="3.9" fill="#087f78"/>
+</svg>
