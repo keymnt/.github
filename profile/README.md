@@ -41,6 +41,12 @@ Learn more:
 📥 [Downloads](https://www.keymnt.com/downloads) ·
 🔐 [Portal](https://portal.keymnt.com)
 
+## Repositories
+
+| Repository | Description |
+| --- | --- |
+| [**datapilot-samples**](https://github.com/keymnt/datapilot-samples) | Sample DataPilot projects across ten industries — multi-axis pivots, dashboards, scorecards and reports, all with synthetic data and ready to open. |
+
 ## Core Concepts
 
 | Concept | Description |
